@@ -35,11 +35,6 @@
 ![1](https://imgur.com/3DrwBKR.png)<br>
 ![](https://imgur.com/N5KwOM5.png)
 
-
-<br><br><br>
-![](https://imgur.com/swE34RS.gif)
-![](https://imgur.com/n1KSD92.gif)
-
 ### ·Neutral
 `Name`<br>
 ![](https://imgur.com/g5Sd3dW.png)
@@ -54,6 +49,8 @@
 ![](https://imgur.com/FqnCQIs.png)
 ![](https://imgur.com/iU7M91B.png)
 ![](https://imgur.com/73jQIBb.png)
+![](https://imgur.com/swE34RS.gif)
+![](https://imgur.com/n1KSD92.gif)
 
 ### ·Hostile
 `Name`<br>
