@@ -40,11 +40,11 @@
 ![](https://imgur.com/oOhmHpO.png)&emsp;
 ![](https://imgur.com/vSQcdm3.png)&emsp;
 ![](https://imgur.com/n8lFy8p.png)&emsp;
-<br>
+![](https://imgur.com/2of5chK.png)<br>
 ![](https://imgur.com/L2QXsic.png)&emsp;
 ![](https://imgur.com/swE34RS.gif)&emsp;
 ![](https://imgur.com/n1KSD92.gif)&emsp;
-<br>
+![](https://imgur.com/BgQgyH7.png)<br>
 ![](https://imgur.com/gTmbo7G.png)&emsp;
 ![](https://imgur.com/z69kw7b.png)&emsp;
 ![](https://imgur.com/99O0DTl.png)&emsp;
