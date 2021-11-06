@@ -1,21 +1,49 @@
 # Spawner Eggs
 ### ·Passive
 `Name`<br>
-![](https://imgur.com/HEuWhNd.png)&emsp;![](https://imgur.com/CgFKJsv.png)&emsp;![](https://imgur.com/LPoSY1g.png)&emsp;
-![](https://imgur.com/WbnCOuh.gif)&emsp;<br><br>
-`Name`<br>
-![](https://imgur.com/KxMzHTo.png)&emsp;![](https://imgur.com/Ho1DpW9.png)
+![](https://imgur.com/HEuWhNd.png)
+![](https://imgur.com/CgFKJsv.png)
+![](https://imgur.com/LPoSY1g.png)
+![](https://imgur.com/WbnCOuh.gif)
+![](https://imgur.com/KxMzHTo.png)
+![](https://imgur.com/Ho1DpW9.png)
+![](https://imgur.com/7zZ4Zmr.png)
+![](https://imgur.com/xcHx6Uc.png)
+![](https://imgur.com/HUTD2Sa.png)
+![](https://imgur.com/WjNWAKX.png)
+![](https://imgur.com/swE34RS.gif)
+![](https://imgur.com/QTImlx6.png)
+![](https://imgur.com/0HvjRRn.png)
+![](https://imgur.com/n1KSD92.gif)
+![](https://imgur.com/UDe7Wez.png)
+![](https://imgur.com/XWNVpOe.png)
+![](https://imgur.com/aqNs6sw.png)
 
 ### ·Neutral
 `Name`<br>
-![](https://imgur.com/g5Sd3dW.png)&emsp;![](https://imgur.com/z69kw7b.png)
+![](https://imgur.com/g5Sd3dW.png)
+![](https://imgur.com/z69kw7b.png)
+![](https://imgur.com/99O0DTl.png)
+![](https://imgur.com/gTmbo7G.png)
+![](https://imgur.com/oOhmHpO.png)
+![](https://imgur.com/QDCBVia.png)
+![](.png)
+![](.png)
 
 ### ·Hostile
 `Name`<br>
-![](https://imgur.com/2HRcrYH.png)&emsp;![](https://imgur.com/8WLDNfT.png)&emsp;![](https://imgur.com/VsPhpGC.png)&emsp;
-![](https://imgur.com/bqQuJSd.png)&emsp;<br><br>
-`Name`<br>
-![](https://imgur.com/D4lgGmj.png)&emsp;![](https://imgur.com/bgTrRLr.png)&emsp;![](https://imgur.com/sIv5vKM.png)
+![](https://imgur.com/2HRcrYH.png)
+![](https://imgur.com/8WLDNfT.png)
+![](https://imgur.com/VsPhpGC.png)
+![](https://imgur.com/bqQuJSd.png)
+![](https://imgur.com/D4lgGmj.png)
+![](https://imgur.com/bgTrRLr.png)
+![](https://imgur.com/sIv5vKM.png)
+![](https://imgur.com/tR8t7fs.png)
+![](https://imgur.com/psxzdta.png)
+![](https://imgur.com/qweKcei.png)
+![](https://imgur.com/s5TbNS7.png)
+![](https://imgur.com/LzAUmYv.png)
 
 # Building Blocks
 ### ·Coal Block
