@@ -18,6 +18,8 @@
 ![](https://imgur.com/UDe7Wez.png)
 ![](https://imgur.com/XWNVpOe.png)
 ![](https://imgur.com/aqNs6sw.png)
+![](.png)
+![](.png)
 
 ### ·Neutral
 `Name`<br>
