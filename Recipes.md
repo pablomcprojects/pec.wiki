@@ -18,8 +18,15 @@
 ![](https://imgur.com/UDe7Wez.png)
 ![](https://imgur.com/XWNVpOe.png)
 ![](https://imgur.com/aqNs6sw.png)
-![](.png)
-![](.png)
+![](https://imgur.com/3jHyuAd.png)
+![](https://imgur.com/CV4IKSq.png)
+![](https://imgur.com/Bp5qyLM.png)
+![](https://imgur.com/W13xyzp.png)
+![](https://imgur.com/uS781dx.png)
+![](https://imgur.com/9Uyf1Kt.gif)
+![](https://imgur.com/MH2cgGS.png)
+![](https://imgur.com/N5KwOM5.png)
+![](https://imgur.com/eq6GshC.png)
 
 ### ·Neutral
 `Name`<br>
@@ -29,8 +36,12 @@
 ![](https://imgur.com/gTmbo7G.png)
 ![](https://imgur.com/oOhmHpO.png)
 ![](https://imgur.com/QDCBVia.png)
-![](.png)
-![](.png)
+![](https://imgur.com/vSQcdm3.png)
+![](https://imgur.com/n8lFy8p.png)
+![](https://imgur.com/L2QXsic.png)
+![](https://imgur.com/FqnCQIs.png)
+![](https://imgur.com/iU7M91B.png)
+![](https://imgur.com/73jQIBb.png)
 
 ### ·Hostile
 `Name`<br>
@@ -46,6 +57,17 @@
 ![](https://imgur.com/qweKcei.png)
 ![](https://imgur.com/s5TbNS7.png)
 ![](https://imgur.com/LzAUmYv.png)
+![](https://imgur.com/yCJUxnX.png)
+![](https://imgur.com/cEEJmCO.png)
+![](https://imgur.com/jIQ0aag.png)
+![](https://imgur.com/o3iVdHz.png)
+![](https://imgur.com/8PbJYnx.png)
+![](https://imgur.com/cjdUjYo.png)
+![](https://imgur.com/OD9fzXM.png)
+![](https://imgur.com/bV162U6.png)
+![](https://imgur.com/zsp0Lj7.png)
+![](https://imgur.com/LnfvxtS.png)
+![](https://imgur.com/CFDk9Jc.png)
 
 # Building Blocks
 ### ·Coal Block
