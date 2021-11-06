@@ -1,29 +1,38 @@
 # Spawner Eggs
 ### ·Passive
+![1](https://imgur.com/C3pzeaL.png)<br>
 ![](https://imgur.com/3jHyuAd.png)&emsp;
 ![](https://imgur.com/Bp5qyLM.png)&emsp;
 ![](https://imgur.com/QTImlx6.png)&emsp;
+![1](https://imgur.com/okg0E2P.png)<br>
 ![](https://imgur.com/7zZ4Zmr.png)&emsp;
 ![](https://imgur.com/WbnCOuh.gif)&emsp;
 ![](https://imgur.com/uS781dx.png)&emsp;
+![1](https://imgur.com/eZmcqPH.png)<br>
 ![](https://imgur.com/XWNVpOe.png)&emsp;
 ![](https://imgur.com/CgFKJsv.png)&emsp;
 ![](https://imgur.com/LPoSY1g.png)&emsp;
+![1](https://imgur.com/r7PRhA3.png)<br>
 ![](https://imgur.com/9Uyf1Kt.gif)&emsp;
 ![](https://imgur.com/CV4IKSq.png)&emsp;
 ![](https://imgur.com/MH2cgGS.png)&emsp;
+![1](https://imgur.com/KwaSscN.png)<br>
 ![](https://imgur.com/KxMzHTo.png)&emsp;
 ![](https://imgur.com/Ho1DpW9.png)&emsp;
 ![](https://imgur.com/eq6GshC.png)&emsp;
+![1](https://imgur.com/nGbp9br.png)<br>
 ![](https://imgur.com/UDe7Wez.png)&emsp;
 ![](https://imgur.com/aqNs6sw.gif)&emsp;
 ![](https://imgur.com/HUTD2Sa.png)&emsp;
+![1](https://imgur.com/swI4J4Z.png)<br>
 ![](https://imgur.com/WjNWAKX.png)&emsp;
 ![](https://imgur.com/tvpXK0S.png)&emsp;
 ![](https://imgur.com/W13xyzp.png)&emsp;
+![1](https://imgur.com/aI4rb15.png)<br>
 ![](https://imgur.com/0HvjRRn.png)&emsp;
 ![](https://imgur.com/xcHx6Uc.png)&emsp;
 ![](https://imgur.com/HEuWhNd.png)&emsp;
+![1](https://imgur.com/3DrwBKR.png)<br>
 ![](https://imgur.com/N5KwOM5.png)
 
 
@@ -77,6 +86,8 @@
 ![](https://imgur.com/S0mhGy5.png)
 ### ·Crying Obsidian
 ![](https://imgur.com/ES3XwI8.png)
+### ·Coarse Dirt
+![](https://imgur.com/JKH7SXc.png)
 ### ·Glowstone Dust
 ![](https://imgur.com/y0lnHIO.png)
 ### ·Grass Block
