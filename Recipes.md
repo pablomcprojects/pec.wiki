@@ -36,21 +36,22 @@
 ![](https://imgur.com/N5KwOM5.png)
 
 ### ·Neutral
-`Name`<br>
-![](https://imgur.com/g5Sd3dW.png)
-![](https://imgur.com/z69kw7b.png)
-![](https://imgur.com/99O0DTl.png)
-![](https://imgur.com/gTmbo7G.png)
-![](https://imgur.com/oOhmHpO.png)
-![](https://imgur.com/QDCBVia.png)
-![](https://imgur.com/vSQcdm3.png)
-![](https://imgur.com/n8lFy8p.png)
-![](https://imgur.com/L2QXsic.png)
-![](https://imgur.com/FqnCQIs.png)
-![](https://imgur.com/iU7M91B.png)
-![](https://imgur.com/73jQIBb.png)
-![](https://imgur.com/swE34RS.gif)
-![](https://imgur.com/n1KSD92.gif)
+![](https://imgur.com/aJidpUT.png)<br>
+![](https://imgur.com/g5Sd3dW.png)&emsp;
+![](https://imgur.com/z69kw7b.png)&emsp;
+![](https://imgur.com/99O0DTl.png)&emsp;
+<br>
+![](https://imgur.com/gTmbo7G.png)&emsp;
+![](https://imgur.com/oOhmHpO.png)&emsp;
+![](https://imgur.com/QDCBVia.png)&emsp;
+![](https://imgur.com/vSQcdm3.png)&emsp;
+![](https://imgur.com/n8lFy8p.png)&emsp;
+![](https://imgur.com/L2QXsic.png)&emsp;
+![](https://imgur.com/FqnCQIs.png)&emsp;
+![](https://imgur.com/iU7M91B.png)&emsp;
+![](https://imgur.com/73jQIBb.png)&emsp;
+![](https://imgur.com/swE34RS.gif)&emsp;
+![](https://imgur.com/n1KSD92.gif)&emsp;
 
 ### ·Hostile
 `Name`<br>
