@@ -1,32 +1,60 @@
 # Spawner Eggs
 ### ·Passive
-`Name`<br>
-![](https://imgur.com/HEuWhNd.png)
-![](https://imgur.com/CgFKJsv.png)
-![](https://imgur.com/LPoSY1g.png)
-![](https://imgur.com/WbnCOuh.gif)
-![](https://imgur.com/KxMzHTo.png)
-![](https://imgur.com/Ho1DpW9.png)
-![](https://imgur.com/7zZ4Zmr.png)
-![](https://imgur.com/xcHx6Uc.png)
-![](https://imgur.com/HUTD2Sa.png)
-![](https://imgur.com/WjNWAKX.png)
-![](https://imgur.com/swE34RS.gif)
-![](https://imgur.com/QTImlx6.png)
-![](https://imgur.com/0HvjRRn.png)
-![](https://imgur.com/n1KSD92.gif)
-![](https://imgur.com/UDe7Wez.png)
-![](https://imgur.com/XWNVpOe.png)
-![](https://imgur.com/aqNs6sw.png)
-![](https://imgur.com/3jHyuAd.png)
-![](https://imgur.com/CV4IKSq.png)
-![](https://imgur.com/Bp5qyLM.png)
-![](https://imgur.com/W13xyzp.png)
-![](https://imgur.com/uS781dx.png)
-![](https://imgur.com/9Uyf1Kt.gif)
-![](https://imgur.com/MH2cgGS.png)
+`Chicken`&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&thinsp;
+`Cow`&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&nbsp;
+`Mooshroom`&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
+`Pig`<br>
+![](https://imgur.com/3jHyuAd.png)&emsp;
+![](https://imgur.com/Bp5qyLM.png)&emsp;
+![](https://imgur.com/QTImlx6.png)&emsp;
+![](https://imgur.com/7zZ4Zmr.png)&emsp;<br><br>
+`Sheep`&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&thinsp;
+`Bat`&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&nbsp;
+`Fox`&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&thinsp;
+`Rabbit`<br>
+![](https://imgur.com/WbnCOuh.gif)&emsp;
+![](https://imgur.com/uS781dx.png)&emsp;
+![](https://imgur.com/XWNVpOe.png)&emsp;
+![](https://imgur.com/CgFKJsv.png)&emsp;<br><br>
+`Turtle`&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&thinsp;&thinsp;&thinsp;
+`Axolotl`&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&nbsp;
+`Cod`&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&thinsp;
+`Tropical Fish`<br>
+![](https://imgur.com/LPoSY1g.png)&emsp;
+![](https://imgur.com/9Uyf1Kt.gif)&emsp;
+![](https://imgur.com/CV4IKSq.png)&emsp;
+![](https://imgur.com/MH2cgGS.png)&emsp;<br><br>
+`Salmon`&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&thinsp;&thinsp;&thinsp;
+`Pufferfish`&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&thinsp;&thinsp;&thinsp;
+`Squid`&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&thinsp;
+`Glow Squid`<br>
+![](https://imgur.com/KxMzHTo.png)&emsp;
+![](https://imgur.com/Ho1DpW9.png)&emsp;
+![](https://imgur.com/eq6GshC.png)&emsp;
+![](https://imgur.com/UDe7Wez.png)&emsp;<br><br>
+`Cat`&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&nbsp;
+`Ocelot`&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&nbsp;&nbsp;
+`Parrot`&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&nbsp;&nbsp;&thinsp;
+`Villager`<br>
+![](https://imgur.com/aqNs6sw.gif)&emsp;
+![](https://imgur.com/HUTD2Sa.png)&emsp;
+![](https://imgur.com/WjNWAKX.png)&emsp;
+![](https://imgur.com/tvpXK0S.png)&emsp;<br><br>
+`Donkey`&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&thinsp;&thinsp;&thinsp;
+`Horse`&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&nbsp;
+`Mule`&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&nbsp;&nbsp;
+`Skeleton Horse`<br>
+![](https://imgur.com/W13xyzp.png)&emsp;
+![](https://imgur.com/0HvjRRn.png)&emsp;
+![](https://imgur.com/xcHx6Uc.png)&emsp;
+![](https://imgur.com/HEuWhNd.png)&emsp;<br><br>
+`Strider`<br>
 ![](https://imgur.com/N5KwOM5.png)
-![](https://imgur.com/eq6GshC.png)
+
+
+<br><br><br>
+![](https://imgur.com/swE34RS.gif)
+![](https://imgur.com/n1KSD92.gif)
 
 ### ·Neutral
 `Name`<br>
