@@ -51,37 +51,45 @@
 ![](https://imgur.com/HoY0z5y.png)<br>
 ![](https://imgur.com/g5Sd3dW.png)&emsp;
 ![](https://imgur.com/FqnCQIs.png)&emsp;
-![](https://imgur.com/iU7M91B.png)&emsp;
+![](https://imgur.com/73jQIBb.png)&emsp;
 
 
 
 ### ·Hostile
-`Name`<br>
-![](https://imgur.com/2HRcrYH.png)
-![](https://imgur.com/8WLDNfT.png)
-![](https://imgur.com/VsPhpGC.png)
-![](https://imgur.com/73jQIBb.png)
-![](https://imgur.com/QDCBVia.png)
-![](https://imgur.com/bqQuJSd.png)
-![](https://imgur.com/D4lgGmj.png)
-![](https://imgur.com/bgTrRLr.png)
-![](https://imgur.com/sIv5vKM.png)
-![](https://imgur.com/tR8t7fs.png)
-![](https://imgur.com/psxzdta.png)
-![](https://imgur.com/qweKcei.png)
-![](https://imgur.com/s5TbNS7.png)
-![](https://imgur.com/LzAUmYv.png)
-![](https://imgur.com/yCJUxnX.png)
-![](https://imgur.com/cEEJmCO.png)
-![](https://imgur.com/jIQ0aag.png)
-![](https://imgur.com/o3iVdHz.png)
-![](https://imgur.com/8PbJYnx.png)
-![](https://imgur.com/cjdUjYo.png)
-![](https://imgur.com/OD9fzXM.png)
-![](https://imgur.com/bV162U6.png)
-![](https://imgur.com/zsp0Lj7.png)
-![](https://imgur.com/LnfvxtS.png)
-![](https://imgur.com/CFDk9Jc.png)
+![](https://imgur.com/Lda6k42.png)<br>
+![Blaze](https://imgur.com/QDCBVia.png)&emsp;
+![Creeper](https://imgur.com/yCJUxnX.png)&emsp;
+![Drowned](https://imgur.com/cEEJmCO.png)&emsp;
+![](https://imgur.com/SnXFS9S.png)<br>
+![Elder Guardian](https://imgur.com/jIQ0aag.png)&emsp;
+![Endermite](https://imgur.com/o3iVdHz.png)&emsp;
+![Evoker](https://imgur.com/8PbJYnx.png)&emsp;
+![](https://imgur.com/2ahiSdJ.png)<br>
+![Ghast](https://imgur.com/LzAUmYv.png)&emsp;
+![Guardian](https://imgur.com/qweKcei.png)&emsp;
+![Husk](https://imgur.com/s5TbNS7.png)&emsp;
+![](https://imgur.com/NJdvj9i.png)<br>
+![Hoglin](https://imgur.com/iU7M91B.png)&emsp;
+![Magma Cube](https://imgur.com/psxzdta.png)&emsp;
+![Piglin Brute](https://imgur.com/bgTrRLr.png)&emsp;
+![](https://imgur.com/AocNj2N.png)<br>
+![Pillager](https://imgur.com/sIv5vKM.png)&emsp;
+![Phantom](https://imgur.com/tR8t7fs.png)&emsp;
+![Ravager](https://imgur.com/D4lgGmj.png)&emsp;
+![](https://imgur.com/pHDAGKo.png)<br>
+![Slime](https://imgur.com/2HRcrYH.png)&emsp;
+![Skeleton](https://imgur.com/8WLDNfT.png)&emsp;
+![Silverfish](https://imgur.com/VsPhpGC.png)&emsp;
+![](https://imgur.com/sk9mMSc.png)<br>
+![Shulker](https://imgur.com/bqQuJSd.png)&emsp;
+![Stray](https://imgur.com/CFDk9Jc.png)&emsp;
+![Vex](https://imgur.com/LnfvxtS.png)&emsp;
+![](https://imgur.com/x0tQYab.png)<br>
+![Whiter Skeleton](https://imgur.com/cjdUjYo.png)&emsp;
+![Zombie](https://imgur.com/OD9fzXM.png)&emsp;
+![Zombie Horse](https://imgur.com/bV162U6.png)&emsp;
+![](https://imgur.com/yOu17De.png)<br>
+![Zombie Villager](https://imgur.com/zsp0Lj7.png)&emsp;
 
 # Building Blocks
 ### ·Coal Block
