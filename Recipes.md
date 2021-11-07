@@ -1,4 +1,10 @@
 # Building Blocks
+### ·Stairs (logs)
+![](https://imgur.com/2sQe3No.gif)
+### ·Slabs (logs)
+![](https://imgur.com/0YwP7M9.gif)
+### ·Any Slab to their original block
+![](https://imgur.com/CZcJlOR.png)
 ### ·Coal Block
 ![](https://imgur.com/S0mhGy5.png)
 ### ·Crying Obsidian
@@ -45,6 +51,8 @@
 ![](https://imgur.com/LRF4yWU.gif)
 ### ·Repeater
 ![](https://imgur.com/oKCz2U6.png)
+### ·Trapdoors
+![](https://imgur.com/raXHNqJ.gif)
 
 # Transportation
 ### ·Boats
